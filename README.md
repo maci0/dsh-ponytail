@@ -161,7 +161,7 @@ second copy.
 bun install         # the client packages are optional peers and stay uninstalled
 bun run build       # tsc -p tsconfig.build.json -> lib/index.js + lib/types/
 bun test            # every tests/*.test.ts, no build step
-bun run typecheck   # tsc -p tsconfig.json
+bun run typecheck   # bun check
 ```
 
 dsh loads plugins on Node ^22.19.0 || >=24.0.0; development and tests run on bun.
